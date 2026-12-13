@@ -149,6 +149,9 @@ alias yrt="yarn run test"
 alias prd="pnpm run dev"
 alias prt="pnpm run test"
 
+alias nrd="npm run dev"
+alias nrt="npm run test"
+
 alias yrec="yarn run eslint:check"
 alias yref="yarn run eslint:fix"
 alias yredc="yarn run eslint-check"
@@ -162,6 +165,13 @@ alias predc="pnpm run eslint-check"
 alias predf="pnpm run eslint-fix"
 alias prpc="pnpm run prettier:check"
 alias prpf="pnpm run prettier:fix"
+
+alias nrec="npm run eslint:check"
+alias nref="npm run eslint:fix"
+alias nredc="npm run eslint-check"
+alias nredf="npm run eslint-fix"
+alias nrpc="npm run prettier:check"
+alias nrpf="npm run prettier:fix"
 
 # export KEYTIMEOUT=10
 
@@ -246,7 +256,6 @@ source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 #   export PATH=`gem environment gemdir`/bin:$PATH
 # fi
 
-PATH=~/.console-ninja/.bin:$PATH
 # Added by Windsurf
 export PATH="/Users/tony/.codeium/windsurf/bin:$PATH"
 
